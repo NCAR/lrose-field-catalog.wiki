@@ -42,4 +42,6 @@ logs/restart:
 
 5. Next, you'll also need to edit the project for the various param files in ~/lrose-field-catalog/projDir/catalog/params/CIDD* files. You should only need to edit the GRIDS section to change the project name and variables that FARM are sending (DBZ, VEl, RHOV, etc)
 
-6. Push all your changes to origin main to keep the lrose-field-catalog repo up to date.
+6. Edit the project names in the ~/lrose-field-catalog/projDir/system/params/project_info file to reflect the new project name. This will ensure that the LDataWriter is finding the data properly once new data has been added to the server.
+
+7. Push all your changes to origin main to keep the lrose-field-catalog repo up to date.
